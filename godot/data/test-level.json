@@ -1,0 +1,77 @@
+{
+ "hero": 100,
+ "towers": [
+  [
+   {
+    "kind": "enemy",
+    "value": 60
+   },
+   {
+    "kind": "fork",
+    "options": [
+     {
+      "kind": "enemy",
+      "value": 150
+     },
+     {
+      "kind": "potion",
+      "value": 50
+     }
+    ]
+   },
+   {
+    "kind": "mult",
+    "value": 2
+   },
+   {
+    "kind": "enemy",
+    "value": 90
+   }
+  ],
+  [
+   {
+    "kind": "grower",
+    "value": 150
+   },
+   {
+    "kind": "fork",
+    "options": [
+     {
+      "kind": "curse",
+      "value": 100
+     },
+     {
+      "kind": "halve"
+     }
+    ]
+   },
+   {
+    "kind": "mirror",
+    "value": 3000
+   },
+   {
+    "kind": "chest",
+    "item": "hint"
+   }
+  ],
+  [
+   {
+    "kind": "sorcerer",
+    "value": 1500
+   },
+   {
+    "kind": "enemy",
+    "value": 3000
+   },
+   {
+    "kind": "enemy",
+    "value": 5000
+   },
+   {
+    "kind": "boss",
+    "value": 10000
+   }
+  ]
+ ],
+ "hint": "Test level. Clear each tower from the bottom up and take the left door at both forks."
+}

@@ -1,0 +1,1541 @@
+{
+  "_about": "The story scenes. 'frame' is the panel's shape as points on the page, from 0,0 at its top left to 1,1 at its bottom right; points past the edges run off the screen. 'style' is bleed (runs off the page, no border shown there), inset (a small panel over a big one, with a white edge) or jagged (a burst-shaped edge, for impacts). A 'dark' page is black, for the Dark Lord. 'shot' names the camera's shot, from research/2026-10-03-manga-shots.md. A panel with no words plays by itself after the one before. 'ratio' is the shape the picture is drawn at, when it is not 16:9 for 'wide' or 1:1 for 'splash'. The game reads 'words'; art/tools/story_panels.py reads 'picture' to draw the panels. 'at' places a balloon in its panel: tl, tr, bl, br (top or bottom, left or right). A hero panel has a boy and a girl picture. 'focus' is the point of the picture, from 0,0 to 1,1, that the crop centres on.",
+  "scenes": {
+    "intro": {
+      "panels": [
+        {
+          "id": "intro-1",
+          "shot": "extreme wide: the place",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.2
+            ],
+            [
+              0,
+              0.23
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [],
+          "picture": "Wide establishing shot of a peaceful green fantasy land on a sunny day: rolling fields, a winding river, small villages with red roofs, and round grey stone towers on the hills. Bright blue sky with white clouds, calm and happy. A landscape only: no people, no characters, no animals in the foreground.",
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "The land was green and full of life.",
+              "pos": [
+                0.31,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intro-2",
+          "shot": "extreme wide: the threat, far off",
+          "frame": [
+            [
+              0,
+              0.25
+            ],
+            [
+              1,
+              0.22
+            ],
+            [
+              1,
+              0.4
+            ],
+            [
+              0,
+              0.42
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [],
+          "picture": "A huge black spiked tower on the far horizon under a blood-red storm with red lightning. On its very top stands a tiny black silhouette of a hooded figure with a spiked crown and a scythe, so small and dark that no face or body can be seen. Black darkness pours down from the tower across the land like smoke, and the fields in front turn grey and dead. No other characters, no people in the foreground.",
+          "focus": [
+            0.5,
+            0.2
+          ],
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "Then the Dark Lord came.",
+              "pos": [
+                0.22,
+                0.27
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intro-goblin",
+          "shot": "threat in the foreground",
+          "frame": [
+            [
+              0,
+              0.44
+            ],
+            [
+              1,
+              0.42
+            ],
+            [
+              1,
+              0.6
+            ],
+            [
+              0,
+              0.62
+            ]
+          ],
+          "ratio": "21:9",
+          "cast": [
+            "goblin"
+          ],
+          "picture": "Over the shoulder of a grinning goblin crouched on top of a round stone tower in the near foreground, his dagger and hooded head large at the right of the frame. Far below, tiny villagers run from their village, and in the distance blue slimes and skeleton warriors climb other towers under a grey sky. The goblin is the focal point; the fleeing village explains why.",
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "Monsters filled every tower.",
+              "pos": [
+                0.21,
+                0.46
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intro-tower",
+          "shot": "extreme wide: tiny hero, huge task",
+          "frame": [
+            [
+              0,
+              0.645
+            ],
+            [
+              0.48,
+              0.635
+            ],
+            [
+              0.42,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "ratio": "2:3",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Extreme wide, low angle: an enormous round grey stone tower fills the whole height of the frame, its top lost in dark storm clouds. At the very bottom stands HERO, tiny, seen from behind, looking up at it. A path of steps leads from the hero to the tower door. The tower's height is the point.",
+          "words": []
+        },
+        {
+          "id": "intro-vow",
+          "shot": "medium close-up: the decision",
+          "frame": [
+            [
+              0.52,
+              0.63
+            ],
+            [
+              1.05,
+              0.62
+            ],
+            [
+              1.05,
+              1.07
+            ],
+            [
+              0.46,
+              1.07
+            ]
+          ],
+          "style": "bleed",
+          "ratio": "2:3",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Medium close-up of HERO from the chest up, gripping the sword hilt at the chest, looking up and off to the left with a determined face, cape blowing, storm light on the face. Plain stormy sky above the head for a speech balloon.",
+          "words": [
+            {
+              "kind": "say",
+              "who": "hero",
+              "at": "tl",
+              "text": "I'll climb them all.",
+              "pos": [
+                0.377,
+                0.69
+              ],
+              "tail": [
+                0.746,
+                0.843
+              ]
+            },
+            {
+              "kind": "shout",
+              "who": "hero",
+              "at": "br",
+              "text": "I'll save everyone!",
+              "pos": [
+                0.37,
+                0.846
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "24": {
+      "panels": [
+        {
+          "id": "24-look",
+          "shot": "medium reaction",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              0.6,
+              0
+            ],
+            [
+              0.54,
+              0.24
+            ],
+            [
+              0,
+              0.24
+            ]
+          ],
+          "ratio": "4:3",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Medium shot of HERO in profile at the base of a stone tower, looking sharply upward with surprise, one hand raised. A loose pebble jumps in the air near the boot. The tower's edge leads the gaze up and out of the frame. Empty sky in the top left for a caption.",
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "BOOM... BOOM...",
+              "pos": [
+                0.16,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "24-foot",
+          "shot": "close insert: the weight",
+          "frame": [
+            [
+              0.64,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.24
+            ],
+            [
+              0.58,
+              0.24
+            ]
+          ],
+          "ratio": "3:4",
+          "cast": [
+            "trollchief"
+          ],
+          "picture": "Insert shot at ground level, low angle: the Troll Chief's giant blue-grey bare foot stomps down onto a stone floor and cracks it, dust and small stones jumping up. Only the foot, the ankle and the bottom edge of a fur loincloth are in the frame; the rest of the troll is out of frame.",
+          "focus": [
+            0.5,
+            0.6
+          ],
+          "words": []
+        },
+        {
+          "id": "24-roof",
+          "shot": "wide confrontation from behind the boss",
+          "frame": [
+            [
+              0,
+              0.265
+            ],
+            [
+              1,
+              0.265
+            ],
+            [
+              1,
+              0.44
+            ],
+            [
+              0,
+              0.465
+            ]
+          ],
+          "ratio": "21:9",
+          "cast": [
+            "trollchief",
+            "hero"
+          ],
+          "picture": "Wide shot from the rooftop of a tall stone tower, looking down past the Troll Chief: his huge dark shoulder, fur cape and stone hammer fill the near left corner of the frame, seen from behind. Far below, at the foot of the tower beside its door, HERO stands tiny, looking up. The height between them is the point. Open sky in the top right.",
+          "words": [
+            {
+              "kind": "say",
+              "who": "Troll Chief",
+              "at": "bl",
+              "text": "A tiny knight beat my goblins?",
+              "pos": [
+                0.787,
+                0.268
+              ],
+              "tail": [
+                0.418,
+                0.295
+              ]
+            }
+          ]
+        },
+        {
+          "id": "24-grip",
+          "shot": "extreme close-up: the hero decides",
+          "frame": [
+            [
+              0,
+              0.485
+            ],
+            [
+              1,
+              0.47
+            ],
+            [
+              1,
+              0.55
+            ],
+            [
+              0,
+              0.565
+            ]
+          ],
+          "ratio": "21:9",
+          "cast": [],
+          "picture": "Extreme close-up, a thin horizontal strip: a hand in a silver plate gauntlet with gold trim tightens around a sword's leather grip and gold crossguard. Only the hand and the hilt; the blade runs out of the frame. Speed lines.",
+          "words": []
+        },
+        {
+          "id": "24-reveal",
+          "shot": "low-angle medium: the boss's challenge",
+          "frame": [
+            [
+              -0.05,
+              0.585
+            ],
+            [
+              1.05,
+              0.585
+            ],
+            [
+              1.05,
+              1.07
+            ],
+            [
+              -0.05,
+              1.07
+            ]
+          ],
+          "style": "bleed",
+          "ratio": "1:1",
+          "cast": [
+            "trollchief"
+          ],
+          "picture": "Dominant low-angle medium shot, looking steeply up from the foot of the tower: the Troll Chief's upper body leans forward over the stone parapet at the top, grinning down. His stone hammer is held out toward the viewer, its head made huge by foreshortening, the handle leading the eye to his face. The parapet and a strip of tower wall show the height. Dark body against a lighter storm sky. Plain sky in the top right for a speech balloon.",
+          "punch": true,
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "words": [
+            {
+              "kind": "say",
+              "who": "Troll Chief",
+              "at": "br",
+              "text": "Come up here. I'll flatten you!",
+              "pos": [
+                0.24,
+                0.615
+              ],
+              "tail": [
+                0.58,
+                0.7
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "25": {
+      "panels": [
+        {
+          "id": "25-down",
+          "shot": "high-angle wide: the boss beaten",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.36
+            ],
+            [
+              0,
+              0.32
+            ]
+          ],
+          "ratio": "4:3",
+          "cast": [
+            "trollchief",
+            "hero"
+          ],
+          "picture": "High-angle wide shot looking down on a stone tower rooftop: the Troll Chief lies sprawled on his back, beaten, his stone hammer broken beside him. HERO stands at the far edge of the roof, small, sword lowered, looking at him. Dust settles. Empty floor in the top left for a balloon.",
+          "focus": [
+            0.5,
+            0.2
+          ],
+          "words": [
+            {
+              "kind": "weak",
+              "who": "Troll Chief",
+              "at": "tl",
+              "text": "Beaten... by a kid?",
+              "pos": [
+                0.17,
+                0.23
+              ],
+              "tail": [
+                0.4,
+                0.22
+              ]
+            }
+          ]
+        },
+        {
+          "id": "25-crown",
+          "shot": "quiet insert: the crown",
+          "frame": [
+            [
+              0.64,
+              0.105
+            ],
+            [
+              0.97,
+              0.105
+            ],
+            [
+              0.97,
+              0.335
+            ],
+            [
+              0.64,
+              0.335
+            ]
+          ],
+          "style": "inset",
+          "ratio": "3:4",
+          "cast": [
+            "trollchief"
+          ],
+          "picture": "Insert shot, close on the ground: the Troll Chief's crown of bone spikes lies on a cracked stone floor, one spike snapped off, dust settling around it. No character in the frame.",
+          "words": []
+        },
+        {
+          "id": "25-2",
+          "shot": "wide: what comes next",
+          "frame": [
+            [
+              0,
+              0.35
+            ],
+            [
+              1,
+              0.39
+            ],
+            [
+              1,
+              0.68
+            ],
+            [
+              0,
+              0.66
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [
+            "troll"
+          ],
+          "picture": "A row of dark round stone towers at dusk. In their windows are the big shadowy silhouettes of trolls, blue-grey brutes with spiked clubs, their eyes glowing yellow. Ominous, purple and orange sky.",
+          "words": [
+            {
+              "kind": "say",
+              "who": "Troll Chief",
+              "at": "tl",
+              "text": "My trolls will crush you. They get twice as strong each room you take!",
+              "pos": [
+                0.24,
+                0.454
+              ],
+              "tail": [
+                0.486,
+                0.343
+              ]
+            }
+          ]
+        },
+        {
+          "id": "25-road",
+          "shot": "over the shoulder: the road ahead",
+          "frame": [
+            [
+              -0.05,
+              0.7
+            ],
+            [
+              1.05,
+              0.72
+            ],
+            [
+              1.05,
+              1.07
+            ],
+            [
+              -0.05,
+              1.07
+            ]
+          ],
+          "style": "bleed",
+          "ratio": "3:2",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Over-the-shoulder shot from behind HERO, whose shoulder, cape and sword resting on the shoulder fill the near left of the frame. The hero looks along a dirt road toward a row of dark stone towers on the horizon, where big troll shadows show in the lit windows. Dusk sky. Sky in the top right for a speech balloon.",
+          "words": [
+            {
+              "kind": "say",
+              "who": "hero",
+              "at": "tr",
+              "text": "Then I'll be quick.",
+              "pos": [
+                0.787,
+                0.758
+              ],
+              "tail": [
+                0.486,
+                0.8
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "49": {
+      "panels": [
+        {
+          "id": "49-1",
+          "shot": "extreme wide: the place",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.17
+            ],
+            [
+              0,
+              0.2
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [],
+          "picture": "A round stone tower wrapped in glowing purple fog at night, with glowing purple magic runes and circles floating around its windows. Mysterious, magical.",
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "The air hums with magic.",
+              "pos": [
+                0.213,
+                0.028
+              ]
+            }
+          ]
+        },
+        {
+          "id": "49-rune",
+          "shot": "insert: the cause",
+          "frame": [
+            [
+              0,
+              0.22
+            ],
+            [
+              0.4,
+              0.22
+            ],
+            [
+              0.36,
+              0.46
+            ],
+            [
+              0,
+              0.46
+            ]
+          ],
+          "ratio": "3:4",
+          "cast": [
+            "archmage"
+          ],
+          "picture": "Insert, close-up: an old bony finger with a long sleeve of purple robe traces a glowing purple magic rune in the dark air; the rune's lines are still being drawn, sparks trailing from the fingertip. Only the hand and the rune.",
+          "words": []
+        },
+        {
+          "id": "49-glow",
+          "shot": "medium: the effect on the hero",
+          "frame": [
+            [
+              0.44,
+              0.22
+            ],
+            [
+              1,
+              0.22
+            ],
+            [
+              1,
+              0.46
+            ],
+            [
+              0.4,
+              0.46
+            ]
+          ],
+          "ratio": "4:3",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Medium shot of HERO inside a dark stone stairwell, stopping mid-step and looking up in surprise as purple light washes over the face and armour from above. Sword ready. The purple light is the focal point.",
+          "words": []
+        },
+        {
+          "id": "49-meet",
+          "shot": "over the shoulder: the confrontation",
+          "frame": [
+            [
+              -0.05,
+              0.49
+            ],
+            [
+              1.05,
+              0.49
+            ],
+            [
+              1.05,
+              0.76
+            ],
+            [
+              -0.05,
+              0.79
+            ]
+          ],
+          "style": "bleed",
+          "ratio": "16:9",
+          "cast": [
+            "hero",
+            "archmage"
+          ],
+          "picture": "Over-the-shoulder shot from behind HERO, whose helmet, shoulder and cape are large and dark in the near left. Across a round tower room, the Archmage floats above the floor in front of a tall window, purple robes and white beard, staff glowing, looking down at the hero with a cold smile. Runes circle him. Space in the top right for a balloon.",
+          "punch": true,
+          "words": [
+            {
+              "kind": "say",
+              "who": "Archmage",
+              "at": "tr",
+              "text": "So you're the one who beat the Troll Chief.",
+              "pos": [
+                0.24,
+                0.71
+              ],
+              "tail": [
+                0.58,
+                0.56
+              ]
+            }
+          ]
+        },
+        {
+          "id": "49-3",
+          "shot": "foreshortened hand: the threat",
+          "frame": [
+            [
+              0.03,
+              0.81
+            ],
+            [
+              0.97,
+              0.79
+            ],
+            [
+              0.97,
+              0.99
+            ],
+            [
+              0.03,
+              0.99
+            ]
+          ],
+          "style": "jagged",
+          "ratio": "16:9",
+          "cast": [
+            "archmage"
+          ],
+          "picture": "Extreme close-up of the Archmage's open bony hand reaching toward the viewer, purple magic fire burning in the shape of a grasping claw, his glowing purple eyes and white beard behind it. Dramatic speed lines.",
+          "words": [
+            {
+              "kind": "shout",
+              "who": "Archmage",
+              "at": "br",
+              "text": "Your power will be MINE!",
+              "pos": [
+                0.78,
+                0.925
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "50": {
+      "panels": [
+        {
+          "id": "50-1",
+          "shot": "medium: the break",
+          "frame": [
+            [
+              0.02,
+              0.01
+            ],
+            [
+              0.98,
+              0.01
+            ],
+            [
+              0.98,
+              0.27
+            ],
+            [
+              0.02,
+              0.31
+            ]
+          ],
+          "style": "jagged",
+          "ratio": "16:9",
+          "cast": [
+            "archmage"
+          ],
+          "picture": "The Archmage's wooden staff cracks and its purple crystal shatters into glowing shards flying outward. The shocked old wizard with a long white beard and purple hat stumbles back. Impact lines.",
+          "words": [
+            {
+              "kind": "weak",
+              "who": "Archmage",
+              "at": "tr",
+              "text": "My magic... broken?",
+              "pos": [
+                0.869,
+                0.055
+              ],
+              "tail": [
+                0.555,
+                0.177
+              ]
+            }
+          ]
+        },
+        {
+          "id": "50-fallen",
+          "shot": "quiet aftermath",
+          "frame": [
+            [
+              0,
+              0.34
+            ],
+            [
+              0.45,
+              0.32
+            ],
+            [
+              0.45,
+              0.62
+            ],
+            [
+              0,
+              0.62
+            ]
+          ],
+          "ratio": "3:4",
+          "cast": [
+            "archmage"
+          ],
+          "picture": "Quiet high-angle shot: the old Archmage sits slumped against a stone wall, beaten, his purple pointed hat fallen on the floor beside him, purple crystal shards glinting on the floor. Calm, dim, few lines.",
+          "words": []
+        },
+        {
+          "id": "50-hands",
+          "shot": "threat in the foreground",
+          "frame": [
+            [
+              0.49,
+              0.32
+            ],
+            [
+              1,
+              0.3
+            ],
+            [
+              1,
+              0.62
+            ],
+            [
+              0.49,
+              0.62
+            ]
+          ],
+          "ratio": "3:4",
+          "cast": [],
+          "picture": "A hooded young sorcerer apprentice in a dark purple robe in the near foreground, face hidden in the hood except glowing purple eyes, one hand held toward the viewer glowing with purple magic. Behind, more hooded apprentices watch from the windows of a stone tower. Sneaky and creepy. Space at the top for a balloon.",
+          "words": [
+            {
+              "kind": "say",
+              "who": "Archmage",
+              "at": "tl",
+              "text": "My sorcerers will steal a bit of your power every move!",
+              "pos": [
+                0.486,
+                0.359
+              ],
+              "tail": [
+                0.295,
+                0.47
+              ]
+            }
+          ]
+        },
+        {
+          "id": "50-3",
+          "shot": "close-up: the answer",
+          "frame": [
+            [
+              -0.05,
+              0.65
+            ],
+            [
+              1.05,
+              0.65
+            ],
+            [
+              1.05,
+              1.07
+            ],
+            [
+              -0.05,
+              1.07
+            ]
+          ],
+          "style": "bleed",
+          "ratio": "16:9",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Close-up of HERO's face and hand: the hero grips the sword hilt tight, determined eyes, a small confident smile. Speed lines behind.",
+          "words": [
+            {
+              "kind": "say",
+              "who": "hero",
+              "at": "tr",
+              "text": "Let them try.",
+              "pos": [
+                0.842,
+                0.704
+              ],
+              "tail": [
+                0.514,
+                0.886
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "74": {
+      "panels": [
+        {
+          "id": "74-arena",
+          "shot": "balanced wide: the arena",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.26
+            ],
+            [
+              0,
+              0.26
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [
+            "champion",
+            "hero"
+          ],
+          "picture": "Balanced, symmetrical wide shot of the flat round top of a tower built like an arena, red and black war banners standing still on both sides. At the far end the Champion stands perfectly still and upright, axe lowered, shield on his arm. At the near end HERO stands small, seen from behind. Calm before the fight; orderly framing. Sky in the top left for a caption.",
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "The Dark Lord's strongest warrior.",
+              "pos": [
+                0.281,
+                0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "74-face",
+          "shot": "medium two-shot: the gap",
+          "frame": [
+            [
+              0,
+              0.29
+            ],
+            [
+              0.66,
+              0.29
+            ],
+            [
+              0.66,
+              0.62
+            ],
+            [
+              0,
+              0.62
+            ]
+          ],
+          "ratio": "1:1",
+          "cast": [
+            "hero",
+            "champion"
+          ],
+          "picture": "Medium two-shot in profile: HERO on the left and the Champion on the right face each other across a clear gap of empty stone floor. The Champion stands tall and still, his double-bladed axe lowered at his side, his round shield up. The hero holds the sword ready. Space at the top for a balloon.",
+          "words": [
+            {
+              "kind": "say",
+              "who": "Champion",
+              "at": "tr",
+              "text": "I am the Champion.",
+              "pos": [
+                0.268,
+                0.346
+              ],
+              "tail": [
+                0.5,
+                0.407
+              ]
+            }
+          ]
+        },
+        {
+          "id": "74-axe",
+          "shot": "insert: the axe moves",
+          "frame": [
+            [
+              0.7,
+              0.29
+            ],
+            [
+              1,
+              0.29
+            ],
+            [
+              1,
+              0.62
+            ],
+            [
+              0.7,
+              0.62
+            ]
+          ],
+          "ratio": "9:16",
+          "cast": [
+            "champion"
+          ],
+          "picture": "Insert shot, low angle, tall frame: the Champion's huge double-bladed battle axe drags along the stone floor of a tower top, sparks flying from its edge, and his bronze greave and sandal step forward beside it. His body above the knees is out of frame.",
+          "words": []
+        },
+        {
+          "id": "74-raise",
+          "shot": "the same two-shot, one change",
+          "frame": [
+            [
+              -0.05,
+              0.65
+            ],
+            [
+              1.05,
+              0.65
+            ],
+            [
+              1.05,
+              1.07
+            ],
+            [
+              -0.05,
+              1.07
+            ]
+          ],
+          "style": "bleed",
+          "ratio": "4:3",
+          "cast": [
+            "hero",
+            "champion"
+          ],
+          "picture": "The same medium two-shot in profile as the reference picture, same places and same gap, with one change: the Champion now raises his double-bladed axe high over his head, ready to strike, the whole axe inside the frame, and the hero drops into a low fighting stance. Diagonal speed lines. Space at the top for a balloon.",
+          "from": "74-face",
+          "punch": true,
+          "words": [
+            {
+              "kind": "say",
+              "who": "Champion",
+              "at": "tl",
+              "text": "No one has ever passed me. And no one ever will.",
+              "pos": [
+                0.268,
+                0.724
+              ],
+              "tail": [
+                0.664,
+                0.745
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "75": {
+      "panels": [
+        {
+          "id": "75-1",
+          "shot": "medium, high angle: the boss beaten",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.32
+            ],
+            [
+              0,
+              0.36
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [
+            "champion"
+          ],
+          "picture": "The defeated Champion kneels on one knee, his round bronze shield split in two beside him, his double-bladed axe stuck in the stone floor. He bows his crested helmet with respect, not anger.",
+          "words": [
+            {
+              "kind": "weak",
+              "who": "Champion",
+              "at": "tr",
+              "text": "You fight well, little hero.",
+              "pos": [
+                0.814,
+                0.055
+              ],
+              "tail": [
+                0.35,
+                0.116
+              ]
+            }
+          ]
+        },
+        {
+          "id": "75-point",
+          "shot": "over the shoulder: where to go",
+          "frame": [
+            [
+              0,
+              0.38
+            ],
+            [
+              1,
+              0.34
+            ],
+            [
+              1,
+              0.76
+            ],
+            [
+              0,
+              0.8
+            ]
+          ],
+          "ratio": "1:1",
+          "cast": [
+            "champion"
+          ],
+          "picture": "Over-the-shoulder shot from behind the kneeling Champion: his bronze crested helmet and muscled arm fill the near right, his arm pointing far away to a huge black spiked tower on the horizon under a red storm. Along the road to it stand tiny shadows of trolls with clubs and hooded sorcerers with glowing purple hands. Sky in the top left for a balloon.",
+          "words": [
+            {
+              "kind": "say",
+              "who": "Champion",
+              "at": "tl",
+              "text": "She waits at the top. Her trolls and sorcerers guard the way.",
+              "pos": [
+                0.828,
+                0.677
+              ],
+              "tail": [
+                0.648,
+                0.522
+              ]
+            }
+          ]
+        },
+        {
+          "id": "75-eyes",
+          "shot": "extreme close-up: the decision",
+          "frame": [
+            [
+              -0.05,
+              0.83
+            ],
+            [
+              1.05,
+              0.82
+            ],
+            [
+              1.05,
+              1.0
+            ],
+            [
+              -0.05,
+              1.0
+            ]
+          ],
+          "style": "bleed",
+          "ratio": "21:9",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Extreme close-up, eyes only: a thin horizontal strip showing just the two determined eyes of HERO, under the front edge of the helmet or circlet, with red storm light shining in them and a few strands of brown hair.",
+          "words": [
+            {
+              "kind": "say",
+              "who": "hero",
+              "at": "tr",
+              "text": "I'm coming.",
+              "pos": [
+                0.869,
+                0.812
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "99": {
+      "page": "dark",
+      "panels": [
+        {
+          "id": "99-hall",
+          "shot": "extreme wide: isolation",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.18
+            ],
+            [
+              0,
+              0.18
+            ]
+          ],
+          "ratio": "21:9",
+          "cast": [],
+          "picture": "Extreme wide shot of the vast flat top of a black spiked tower at night under a red storm: a long empty floor of black stone, and far away in the very centre a tiny throne of black spikes with a hooded figure on it. Enormous empty space around it. The emptiness is the point.",
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "The top of the last tower.",
+              "pos": [
+                0.213,
+                0.028
+              ]
+            }
+          ]
+        },
+        {
+          "id": "99-hand",
+          "shot": "cropped insert: a hint",
+          "frame": [
+            [
+              0,
+              0.2
+            ],
+            [
+              0.38,
+              0.2
+            ],
+            [
+              0.34,
+              0.42
+            ],
+            [
+              0,
+              0.42
+            ]
+          ],
+          "ratio": "3:4",
+          "cast": [],
+          "picture": "Insert, close-up: a pale slender hand with dark red armoured cuffs rests on the black spiked armrest of a throne, one finger tapping slowly. Only the hand and the armrest, in deep shadow with red light.",
+          "words": []
+        },
+        {
+          "id": "99-voice",
+          "shot": "medium: the hero hears her",
+          "frame": [
+            [
+              0.42,
+              0.2
+            ],
+            [
+              1,
+              0.2
+            ],
+            [
+              1,
+              0.42
+            ],
+            [
+              0.38,
+              0.42
+            ]
+          ],
+          "ratio": "4:3",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Medium shot of HERO stepping onto the top of a black tower at night, red storm light behind, stopping and staring ahead into the darkness, sword raised, tense. The speaker is out of frame. Dark sky at the top for a balloon.",
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "words": [
+            {
+              "kind": "say",
+              "who": "Dark Lord",
+              "at": "tr",
+              "text": "So. A child climbed all my towers.",
+              "pos": [
+                0.84,
+                0.18
+              ],
+              "tail": [
+                0.999,
+                0.3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "99-walk",
+          "shot": "held pause: the empty approach",
+          "frame": [
+            [
+              0,
+              0.44
+            ],
+            [
+              1,
+              0.44
+            ],
+            [
+              1,
+              0.53
+            ],
+            [
+              0,
+              0.53
+            ]
+          ],
+          "ratio": "21:9",
+          "cast": [
+            "hero"
+          ],
+          "picture": "A thin wide strip: HERO small at the left edge, seen from behind, and a long empty black stone floor stretching right toward a distant dark throne at the far right edge. Nothing else. Silence and distance.",
+          "words": []
+        },
+        {
+          "id": "99-3",
+          "shot": "full figure, low angle: the reveal",
+          "frame": [
+            [
+              -0.05,
+              0.55
+            ],
+            [
+              1.05,
+              0.55
+            ],
+            [
+              1.05,
+              1.07
+            ],
+            [
+              -0.05,
+              1.07
+            ]
+          ],
+          "style": "bleed",
+          "ratio": "1:1",
+          "cast": [
+            "darklord"
+          ],
+          "picture": "The Dark Lord revealed: a beautiful but frightening pale woman with long flowing white hair, glowing red eyes and a black spiked crown, wearing dark red and black armour fully covering her chest and a torn black cape, holding a tall black scythe with a red blade. She smiles coldly at the viewer. Red lightning, dark aura, speed lines. Suitable for children.",
+          "punch": true,
+          "words": [
+            {
+              "kind": "say",
+              "who": "Dark Lord",
+              "at": "bl",
+              "text": "Come, little hero. Show me your strength.",
+              "pos": [
+                0.227,
+                0.791
+              ],
+              "tail": [
+                0.541,
+                0.654
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "100": {
+      "panels": [
+        {
+          "id": "100-1",
+          "shot": "medium: the darkness leaves",
+          "frame": [
+            [
+              0.02,
+              0.01
+            ],
+            [
+              0.98,
+              0.01
+            ],
+            [
+              0.98,
+              0.25
+            ],
+            [
+              0.02,
+              0.21
+            ]
+          ],
+          "style": "jagged",
+          "ratio": "16:9",
+          "cast": [
+            "darklord"
+          ],
+          "picture": "The defeated Dark Lord, a pale woman with long white hair in dark red and black armour, kneels as her black spiked crown falls and cracks and her scythe lies broken. Black darkness pulls away from her body like smoke into the sky. She looks shocked.",
+          "words": [
+            {
+              "kind": "weak",
+              "who": "Dark Lord",
+              "at": "tr",
+              "text": "No... my darkness...!",
+              "pos": [
+                0.842,
+                0.049
+              ],
+              "tail": [
+                0.555,
+                0.076
+              ]
+            }
+          ]
+        },
+        {
+          "id": "100-crown",
+          "shot": "quiet insert: the crown",
+          "frame": [
+            [
+              0,
+              0.24
+            ],
+            [
+              1,
+              0.28
+            ],
+            [
+              1,
+              0.36
+            ],
+            [
+              0,
+              0.34
+            ]
+          ],
+          "ratio": "21:9",
+          "cast": [
+            "darklord"
+          ],
+          "picture": "Insert shot, close on the floor: the Dark Lord's black spiked crown lies cracked in two on a stone floor, golden sunlight falling across it, the last wisps of black smoke fading away. No character in the frame.",
+          "words": []
+        },
+        {
+          "id": "100-2",
+          "shot": "extreme wide: the land saved",
+          "frame": [
+            [
+              0,
+              0.38
+            ],
+            [
+              1,
+              0.38
+            ],
+            [
+              1,
+              0.52
+            ],
+            [
+              0,
+              0.5
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [],
+          "picture": "Golden sunlight breaks through dark clouds over a fantasy land. The grey dead fields turn green again, flowers bloom, and happy villagers cheer and wave in front of their village and round stone towers.",
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "The darkness faded. The land was saved.",
+              "pos": [
+                0.281,
+                0.411
+              ]
+            }
+          ]
+        },
+        {
+          "id": "100-3",
+          "shot": "full figure, low angle: the win",
+          "frame": [
+            [
+              -0.05,
+              0.54
+            ],
+            [
+              1.05,
+              0.55
+            ],
+            [
+              1.05,
+              1.07
+            ],
+            [
+              -0.05,
+              1.07
+            ]
+          ],
+          "style": "bleed",
+          "ratio": "1:1",
+          "cast": [
+            "hero"
+          ],
+          "picture": "HERO stands on top of a stone tower, raising the sword high toward a golden sunrise, cape blowing, big happy smile. Sparkles of light, radiating speed lines, triumphant.",
+          "punch": true,
+          "words": [
+            {
+              "kind": "shout",
+              "who": "hero",
+              "at": "bl",
+              "text": "We did it!",
+              "pos": [
+                0.213,
+                0.616
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

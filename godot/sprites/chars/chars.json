@@ -1,0 +1,402 @@
+{
+ "hero": {
+  "size": [
+   29,
+   41
+  ],
+  "pad": 1,
+  "body_h": 39,
+  "src_h": 39,
+  "cx": 15.5
+ },
+ "hero-breathe": {
+  "size": [
+   29,
+   41
+  ],
+  "pad": 1,
+  "body_h": 39,
+  "src_h": 39,
+  "cx": 15.5
+ },
+ "hero-crouch": {
+  "size": [
+   39,
+   30
+  ],
+  "pad": 1,
+  "body_h": 28,
+  "src_h": 28,
+  "cx": 21.5
+ },
+ "hero-air": {
+  "size": [
+   31,
+   36
+  ],
+  "pad": 1,
+  "body_h": 34,
+  "src_h": 34,
+  "cx": 16.5
+ },
+ "hero-land": {
+  "size": [
+   36,
+   30
+  ],
+  "pad": 1,
+  "body_h": 28,
+  "src_h": 28,
+  "cx": 19.5
+ },
+ "hero-windup": {
+  "size": [
+   34,
+   41
+  ],
+  "pad": 1,
+  "body_h": 39,
+  "src_h": 39,
+  "cx": 19.5
+ },
+ "hero-lunge": {
+  "size": [
+   50,
+   38
+  ],
+  "pad": 1,
+  "body_h": 36,
+  "src_h": 36,
+  "cx": 25.5
+ },
+ "hero-follow": {
+  "size": [
+   32,
+   40
+  ],
+  "pad": 1,
+  "body_h": 38,
+  "src_h": 38,
+  "cx": 16.5
+ },
+ "hero-hurt": {
+  "size": [
+   35,
+   36
+  ],
+  "pad": 1,
+  "body_h": 34,
+  "src_h": 34,
+  "cx": 22.5
+ },
+ "hero-defeated": {
+  "size": [
+   40,
+   32
+  ],
+  "pad": 1,
+  "body_h": 30,
+  "src_h": 30,
+  "cx": 17.5
+ },
+ "hero-victory": {
+  "size": [
+   33,
+   42
+  ],
+  "pad": 1,
+  "body_h": 40,
+  "src_h": 40,
+  "cx": 22.5
+ },
+ "heroine": {
+  "size": [
+   29,
+   37
+  ],
+  "pad": 1,
+  "body_h": 35,
+  "src_h": 35,
+  "cx": 17.5
+ },
+ "heroine-breathe": {
+  "size": [
+   29,
+   36
+  ],
+  "pad": 1,
+  "body_h": 34,
+  "src_h": 34,
+  "cx": 16.5
+ },
+ "heroine-crouch": {
+  "size": [
+   35,
+   28
+  ],
+  "pad": 1,
+  "body_h": 26,
+  "src_h": 26,
+  "cx": 21.5
+ },
+ "heroine-air": {
+  "size": [
+   28,
+   32
+  ],
+  "pad": 1,
+  "body_h": 30,
+  "src_h": 30,
+  "cx": 17.5
+ },
+ "heroine-land": {
+  "size": [
+   34,
+   23
+  ],
+  "pad": 1,
+  "body_h": 21,
+  "src_h": 21,
+  "cx": 21.5
+ },
+ "heroine-windup": {
+  "size": [
+   32,
+   34
+  ],
+  "pad": 1,
+  "body_h": 32,
+  "src_h": 32,
+  "cx": 23.5
+ },
+ "heroine-lunge": {
+  "size": [
+   40,
+   34
+  ],
+  "pad": 1,
+  "body_h": 32,
+  "src_h": 32,
+  "cx": 21.5
+ },
+ "heroine-follow": {
+  "size": [
+   31,
+   33
+  ],
+  "pad": 1,
+  "body_h": 31,
+  "src_h": 31,
+  "cx": 16.5
+ },
+ "heroine-hurt": {
+  "size": [
+   34,
+   32
+  ],
+  "pad": 1,
+  "body_h": 30,
+  "src_h": 30,
+  "cx": 21.5
+ },
+ "heroine-defeated": {
+  "size": [
+   38,
+   28
+  ],
+  "pad": 1,
+  "body_h": 26,
+  "src_h": 26,
+  "cx": 19.0
+ },
+ "heroine-victory": {
+  "size": [
+   36,
+   40
+  ],
+  "pad": 1,
+  "body_h": 38,
+  "src_h": 38,
+  "cx": 21.5
+ },
+ "skeleton": {
+  "size": [
+   40,
+   41
+  ],
+  "pad": 1,
+  "body_h": 39,
+  "src_h": 39
+ },
+ "wisp": {
+  "size": [
+   376,
+   404
+  ],
+  "pad": 2,
+  "body_h": 400,
+  "src_h": 1009
+ },
+ "darkknight": {
+  "size": [
+   63,
+   47
+  ],
+  "pad": 1,
+  "body_h": 45,
+  "src_h": 45
+ },
+ "goblin": {
+  "size": [
+   32,
+   34
+  ],
+  "pad": 1,
+  "body_h": 32,
+  "src_h": 32
+ },
+ "slime": {
+  "size": [
+   21,
+   20
+  ],
+  "pad": 1,
+  "body_h": 18,
+  "src_h": 18
+ },
+ "troll": {
+  "size": [
+   48,
+   50
+  ],
+  "pad": 1,
+  "body_h": 48,
+  "src_h": 48
+ },
+ "sorcerer": {
+  "size": [
+   31,
+   36
+  ],
+  "pad": 1,
+  "body_h": 34,
+  "src_h": 34
+ },
+ "trollchief": {
+  "size": [
+   61,
+   56
+  ],
+  "pad": 1,
+  "body_h": 54,
+  "src_h": 54
+ },
+ "archmage": {
+  "size": [
+   39,
+   49
+  ],
+  "pad": 1,
+  "body_h": 47,
+  "src_h": 47
+ },
+ "champion": {
+  "size": [
+   51,
+   50
+  ],
+  "pad": 1,
+  "body_h": 48,
+  "src_h": 48
+ },
+ "darklord": {
+  "size": [
+   62,
+   55
+  ],
+  "pad": 1,
+  "body_h": 53,
+  "src_h": 53
+ },
+ "potion": {
+  "size": [
+   20,
+   25
+  ],
+  "pad": 1,
+  "body_h": 23,
+  "src_h": 23
+ },
+ "gem": {
+  "size": [
+   25,
+   22
+  ],
+  "pad": 1,
+  "body_h": 20,
+  "src_h": 20
+ },
+ "curse": {
+  "size": [
+   28,
+   33
+  ],
+  "pad": 1,
+  "body_h": 31,
+  "src_h": 31
+ },
+ "halve-shield": {
+  "size": [
+   30,
+   26
+  ],
+  "pad": 1,
+  "body_h": 24,
+  "src_h": 24
+ },
+ "halve-sword": {
+  "size": [
+   38,
+   23
+  ],
+  "pad": 1,
+  "body_h": 21,
+  "src_h": 21
+ },
+ "mirror": {
+  "size": [
+   22,
+   28
+  ],
+  "pad": 1,
+  "body_h": 26,
+  "src_h": 26
+ },
+ "chest": {
+  "size": [
+   29,
+   22
+  ],
+  "pad": 1,
+  "body_h": 20,
+  "src_h": 20
+ },
+ "chest-open": {
+  "size": [
+   30,
+   27
+  ],
+  "pad": 1,
+  "body_h": 25,
+  "src_h": 25
+ },
+ "bomb": {
+  "size": [
+   19,
+   28
+  ],
+  "pad": 1,
+  "body_h": 26,
+  "src_h": 26
+ }
+}
