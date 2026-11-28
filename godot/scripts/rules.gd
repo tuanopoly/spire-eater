@@ -6,8 +6,10 @@
 class_name Rules
 
 const HOSTILE := ["enemy", "boss", "grower", "sorcerer"]
-## What a chest says it holds: the power-up buttons' own names, so a chest's WAVE is the
-## button's Wave. The web game's chests still say SHOCKWAVE.
+## The word for a chest's power-up when it opens: the power-up buttons' own names, so a
+## chest's WAVE is the button's Wave. The web game's chests still say SHOCKWAVE. A closed
+## chest no longer says it (design/mystery-chests-v1.md, Tuan on 2026-10-30: "I don't want
+## the chest to show what's in it").
 const CHEST_LABELS := { "hint": "HINT", "rewind": "REWIND", "bomb": "BOMB", "shockwave": "WAVE" }
 
 
@@ -200,7 +202,7 @@ static func cell_label(cell: Dictionary, moves := 0, digits := 3) -> String:
 		"mirror":
 			return "=" + format_power(cell.value, digits)
 		"chest":
-			return "EMPTY" if cell.get("opened", false) else CHEST_LABELS[cell.item]
+			return "" if cell.get("opened", false) else "?"
 	return ""
 
 
@@ -226,15 +228,22 @@ static func copy_state(state: Dictionary) -> Dictionary:
 
 
 ## The level with its chests open and empty, as on a try after the one that took them.
-static func open_chests(level: Dictionary) -> Dictionary:
+## `which` lists the chests to open by index, counting the level's chests from 0, towers
+## left to right and floors bottom to top. Without it, every chest opens.
+static func open_chests(level: Dictionary, which = null) -> Dictionary:
 	var towers := []
+	var index := 0
 	for floors in level.towers:
-		towers.append(floors.map(func(cell):
-			if cell.kind != "chest":
-				return cell
-			var open: Dictionary = cell.duplicate()
-			open.opened = true
-			return open))
+		var tower := []
+		for cell in floors:
+			var out: Dictionary = cell
+			if cell.kind == "chest":
+				if which == null or index in which:
+					out = cell.duplicate()
+					out.opened = true
+				index += 1
+			tower.append(out)
+		towers.append(tower)
 	return { "hero": level.hero, "towers": towers }
 
 

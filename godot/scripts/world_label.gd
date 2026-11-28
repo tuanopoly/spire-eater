@@ -11,7 +11,7 @@ var world := Vector3.ZERO
 var world_height := 0.58
 ## Extra size on top, for the pop when a number counts up.
 var zoom := 1.0
-## How tall the capitals stand as a share of the font size: Lilita One's are about 0.72
+## How tall the capitals stand as a share of the font size, until the label's owner sets it
 var cap := 0.72
 var icon: TextureRect
 var plate: StyleBoxFlat

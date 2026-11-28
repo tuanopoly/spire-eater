@@ -1,23 +1,30 @@
 ; Engine configuration file.
-; Tower Climb, the Godot version. See README.md in this folder.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
 
 config_version=5
+
+[admob]
+
+general/android/enabled=false
+general/ios/app_id="ca-app-pub-3940256099942544~1458002511"
 
 [application]
 
 config/name="Spire Eater"
-config/version="0.2.2"
+config/version="2.0.1"
+run/main_scene="res://main.tscn"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="tuanopoly-tower-climb"
-run/main_scene="res://main.tscn"
-config/features=PackedStringArray("4.7", "Mobile")
 config/quit_on_go_back=false
-config/icon="res://icon.png"
+config/features=PackedStringArray("4.7", "Mobile")
 boot_splash/bg_color=Color(0.09, 0.07, 0.09, 1)
-boot_splash/show_image=true
 boot_splash/image="res://splash.png"
-boot_splash/stretch_mode=1
-boot_splash/use_filter=true
+config/icon="res://icon.png"
 
 [display]
 
@@ -29,14 +36,13 @@ window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/handheld/orientation=1
 
-[input_devices]
+[editor_plugins]
 
-pointing/emulate_mouse_from_touch=true
+enabled=PackedStringArray("res://addons/admob/plugin.cfg")
 
 [rendering]
 
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
-environment/defaults/default_clear_color=Color(0.09, 0.07, 0.09, 1)
-
 textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.09, 0.07, 0.09, 1)

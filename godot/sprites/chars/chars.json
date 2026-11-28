@@ -398,5 +398,113 @@
   "pad": 1,
   "body_h": 26,
   "src_h": 26
+ },
+ "wolf": {
+  "size": [
+   38,
+   28
+  ],
+  "pad": 1,
+  "body_h": 26,
+  "src_h": 26
+ },
+ "bandit": {
+  "size": [
+   29,
+   34
+  ],
+  "pad": 1,
+  "body_h": 32,
+  "src_h": 32
+ },
+ "berserker": {
+  "size": [
+   37,
+   42
+  ],
+  "pad": 1,
+  "body_h": 40,
+  "src_h": 40
+ },
+ "banditlord": {
+  "size": [
+   59,
+   48
+  ],
+  "pad": 1,
+  "body_h": 46,
+  "src_h": 46
+ },
+ "imp": {
+  "size": [
+   24,
+   20
+  ],
+  "pad": 1,
+  "body_h": 18,
+  "src_h": 18
+ },
+ "spellbook": {
+  "size": [
+   38,
+   32
+  ],
+  "pad": 1,
+  "body_h": 30,
+  "src_h": 30
+ },
+ "armour": {
+  "size": [
+   32,
+   41
+  ],
+  "pad": 1,
+  "body_h": 39,
+  "src_h": 39
+ },
+ "basilisk": {
+  "size": [
+   65,
+   48
+  ],
+  "pad": 1,
+  "body_h": 46,
+  "src_h": 46
+ },
+ "bat": {
+  "size": [
+   31,
+   18
+  ],
+  "pad": 1,
+  "body_h": 16,
+  "src_h": 16
+ },
+ "gargoyle": {
+  "size": [
+   38,
+   33
+  ],
+  "pad": 1,
+  "body_h": 31,
+  "src_h": 31
+ },
+ "shadowknight": {
+  "size": [
+   49,
+   42
+  ],
+  "pad": 1,
+  "body_h": 40,
+  "src_h": 40
+ },
+ "wyvern": {
+  "size": [
+   62,
+   50
+  ],
+  "pad": 1,
+  "body_h": 48,
+  "src_h": 48
  }
 }

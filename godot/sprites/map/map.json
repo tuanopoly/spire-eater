@@ -1,0 +1,1447 @@
+{
+ "about": "The climb map, written by art/overhaul/map/tools/map_post.py. Pixels are map pixels from the top left of map.png (390 x 3376). One map pixel is one point on a 390-point phone, so draw it at 3 device pixels on an iPhone, with hard pixels. \"screen\" is which of map-1.png (bottom) to map-4.png (top) holds the point, and \"screen_at\" the point inside that file. \"haze\" is the colour to tint haze.png with in each chapter, if the game lays it over the map.",
+ "size": [
+  390,
+  3376
+ ],
+ "screen_size": [
+  390,
+  844
+ ],
+ "stones": [
+  {
+   "level": 1,
+   "kind": "level",
+   "at": [
+    234.4,
+    3267.4
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    234.4,
+    735.4
+   ]
+  },
+  {
+   "level": 2,
+   "kind": "level",
+   "at": [
+    271.7,
+    3243.6
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    271.7,
+    711.6
+   ]
+  },
+  {
+   "level": 3,
+   "kind": "level",
+   "at": [
+    302.8,
+    3212.7
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    302.8,
+    680.7
+   ]
+  },
+  {
+   "level": 4,
+   "kind": "level",
+   "at": [
+    302.3,
+    3171.2
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    302.3,
+    639.2
+   ]
+  },
+  {
+   "level": 5,
+   "kind": "level",
+   "at": [
+    270.8,
+    3140.5
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    270.8,
+    608.5
+   ]
+  },
+  {
+   "level": 6,
+   "kind": "level",
+   "at": [
+    233.5,
+    3116.9
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    233.5,
+    584.9
+   ]
+  },
+  {
+   "level": 7,
+   "kind": "level",
+   "at": [
+    195.0,
+    3095.7
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    195.0,
+    563.7
+   ]
+  },
+  {
+   "level": 8,
+   "kind": "level",
+   "at": [
+    156.5,
+    3074.5
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    156.5,
+    542.5
+   ]
+  },
+  {
+   "level": 9,
+   "kind": "level",
+   "at": [
+    119.2,
+    3050.9
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    119.2,
+    518.9
+   ]
+  },
+  {
+   "level": 10,
+   "kind": "level",
+   "at": [
+    87.8,
+    3020.4
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    87.8,
+    488.4
+   ]
+  },
+  {
+   "level": 11,
+   "kind": "level",
+   "at": [
+    87.2,
+    2978.7
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    87.2,
+    446.7
+   ]
+  },
+  {
+   "level": 12,
+   "kind": "level",
+   "at": [
+    118.3,
+    2947.8
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    118.3,
+    415.8
+   ]
+  },
+  {
+   "level": 13,
+   "kind": "level",
+   "at": [
+    155.6,
+    2924.1
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    155.6,
+    392.1
+   ]
+  },
+  {
+   "level": 14,
+   "kind": "level",
+   "at": [
+    194.1,
+    2902.9
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    194.1,
+    370.9
+   ]
+  },
+  {
+   "level": 15,
+   "kind": "level",
+   "at": [
+    232.6,
+    2881.7
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    232.6,
+    349.7
+   ]
+  },
+  {
+   "level": 16,
+   "kind": "level",
+   "at": [
+    270.1,
+    2858.1
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    270.1,
+    326.1
+   ]
+  },
+  {
+   "level": 17,
+   "kind": "level",
+   "at": [
+    301.7,
+    2827.9
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    301.7,
+    295.9
+   ]
+  },
+  {
+   "level": 18,
+   "kind": "level",
+   "at": [
+    303.4,
+    2786.3
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    303.4,
+    254.3
+   ]
+  },
+  {
+   "level": 19,
+   "kind": "level",
+   "at": [
+    272.7,
+    2755.1
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    272.7,
+    223.1
+   ]
+  },
+  {
+   "level": 20,
+   "kind": "level",
+   "at": [
+    235.6,
+    2731.4
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    235.6,
+    199.4
+   ]
+  },
+  {
+   "level": 21,
+   "kind": "level",
+   "at": [
+    196.9,
+    2710.0
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    196.9,
+    178.0
+   ]
+  },
+  {
+   "level": 22,
+   "kind": "level",
+   "at": [
+    158.3,
+    2688.8
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    158.3,
+    156.8
+   ]
+  },
+  {
+   "level": 23,
+   "kind": "level",
+   "at": [
+    120.8,
+    2665.4
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    120.8,
+    133.4
+   ]
+  },
+  {
+   "level": 24,
+   "kind": "level",
+   "at": [
+    88.9,
+    2635.4
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    88.9,
+    103.4
+   ]
+  },
+  {
+   "level": 25,
+   "kind": "boss",
+   "at": [
+    86.1,
+    2593.8
+   ],
+   "chapter": "morning",
+   "screen": 1,
+   "screen_at": [
+    86.1,
+    61.8
+   ]
+  },
+  {
+   "level": 26,
+   "kind": "level",
+   "at": [
+    116.6,
+    2562.3
+   ],
+   "chapter": "golden",
+   "screen": 1,
+   "screen_at": [
+    116.6,
+    30.3
+   ]
+  },
+  {
+   "level": 27,
+   "kind": "level",
+   "at": [
+    153.6,
+    2538.5
+   ],
+   "chapter": "golden",
+   "screen": 1,
+   "screen_at": [
+    153.6,
+    6.5
+   ]
+  },
+  {
+   "level": 28,
+   "kind": "level",
+   "at": [
+    192.2,
+    2517.2
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    192.2,
+    829.2
+   ]
+  },
+  {
+   "level": 29,
+   "kind": "level",
+   "at": [
+    230.8,
+    2496.0
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    230.8,
+    808.0
+   ]
+  },
+  {
+   "level": 30,
+   "kind": "named",
+   "at": [
+    268.4,
+    2472.6
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    268.4,
+    784.6
+   ]
+  },
+  {
+   "level": 31,
+   "kind": "level",
+   "at": [
+    300.5,
+    2442.9
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    300.5,
+    754.9
+   ]
+  },
+  {
+   "level": 32,
+   "kind": "level",
+   "at": [
+    304.3,
+    2401.3
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    304.3,
+    713.3
+   ]
+  },
+  {
+   "level": 33,
+   "kind": "level",
+   "at": [
+    274.3,
+    2369.6
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    274.3,
+    681.6
+   ]
+  },
+  {
+   "level": 34,
+   "kind": "level",
+   "at": [
+    237.3,
+    2345.7
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    237.3,
+    657.7
+   ]
+  },
+  {
+   "level": 35,
+   "kind": "named",
+   "at": [
+    198.8,
+    2324.3
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    198.8,
+    636.3
+   ]
+  },
+  {
+   "level": 36,
+   "kind": "level",
+   "at": [
+    160.1,
+    2303.1
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    160.1,
+    615.1
+   ]
+  },
+  {
+   "level": 37,
+   "kind": "level",
+   "at": [
+    122.5,
+    2279.9
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    122.5,
+    591.9
+   ]
+  },
+  {
+   "level": 38,
+   "kind": "level",
+   "at": [
+    90.1,
+    2250.4
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    90.1,
+    562.4
+   ]
+  },
+  {
+   "level": 39,
+   "kind": "level",
+   "at": [
+    85.1,
+    2209.0
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    85.1,
+    521.0
+   ]
+  },
+  {
+   "level": 40,
+   "kind": "named",
+   "at": [
+    114.8,
+    2176.9
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    114.8,
+    488.9
+   ]
+  },
+  {
+   "level": 41,
+   "kind": "level",
+   "at": [
+    151.8,
+    2152.8
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    151.8,
+    464.8
+   ]
+  },
+  {
+   "level": 42,
+   "kind": "level",
+   "at": [
+    190.6,
+    2131.3
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    190.6,
+    443.3
+   ]
+  },
+  {
+   "level": 43,
+   "kind": "level",
+   "at": [
+    229.0,
+    2110.3
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    229.0,
+    422.3
+   ]
+  },
+  {
+   "level": 44,
+   "kind": "level",
+   "at": [
+    266.7,
+    2087.0
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    266.7,
+    399.0
+   ]
+  },
+  {
+   "level": 45,
+   "kind": "named",
+   "at": [
+    299.3,
+    2057.9
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    299.3,
+    369.9
+   ]
+  },
+  {
+   "level": 46,
+   "kind": "level",
+   "at": [
+    305.3,
+    2016.5
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    305.3,
+    328.5
+   ]
+  },
+  {
+   "level": 47,
+   "kind": "level",
+   "at": [
+    275.8,
+    1984.1
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    275.8,
+    296.1
+   ]
+  },
+  {
+   "level": 48,
+   "kind": "level",
+   "at": [
+    239.1,
+    1960.0
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    239.1,
+    272.0
+   ]
+  },
+  {
+   "level": 49,
+   "kind": "level",
+   "at": [
+    200.3,
+    1938.5
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    200.3,
+    250.5
+   ]
+  },
+  {
+   "level": 50,
+   "kind": "boss",
+   "at": [
+    161.9,
+    1917.4
+   ],
+   "chapter": "golden",
+   "screen": 2,
+   "screen_at": [
+    161.9,
+    229.4
+   ]
+  },
+  {
+   "level": 51,
+   "kind": "level",
+   "at": [
+    124.2,
+    1894.4
+   ],
+   "chapter": "sunset",
+   "screen": 2,
+   "screen_at": [
+    124.2,
+    206.4
+   ]
+  },
+  {
+   "level": 52,
+   "kind": "level",
+   "at": [
+    91.4,
+    1865.4
+   ],
+   "chapter": "sunset",
+   "screen": 2,
+   "screen_at": [
+    91.4,
+    177.4
+   ]
+  },
+  {
+   "level": 53,
+   "kind": "level",
+   "at": [
+    84.3,
+    1824.1
+   ],
+   "chapter": "sunset",
+   "screen": 2,
+   "screen_at": [
+    84.3,
+    136.1
+   ]
+  },
+  {
+   "level": 54,
+   "kind": "level",
+   "at": [
+    113.3,
+    1791.4
+   ],
+   "chapter": "sunset",
+   "screen": 2,
+   "screen_at": [
+    113.3,
+    103.4
+   ]
+  },
+  {
+   "level": 55,
+   "kind": "named",
+   "at": [
+    150.1,
+    1767.2
+   ],
+   "chapter": "sunset",
+   "screen": 2,
+   "screen_at": [
+    150.1,
+    79.2
+   ]
+  },
+  {
+   "level": 56,
+   "kind": "level",
+   "at": [
+    188.7,
+    1745.6
+   ],
+   "chapter": "sunset",
+   "screen": 2,
+   "screen_at": [
+    188.7,
+    57.6
+   ]
+  },
+  {
+   "level": 57,
+   "kind": "level",
+   "at": [
+    227.2,
+    1724.6
+   ],
+   "chapter": "sunset",
+   "screen": 2,
+   "screen_at": [
+    227.2,
+    36.6
+   ]
+  },
+  {
+   "level": 58,
+   "kind": "level",
+   "at": [
+    265.0,
+    1701.5
+   ],
+   "chapter": "sunset",
+   "screen": 2,
+   "screen_at": [
+    265.0,
+    13.5
+   ]
+  },
+  {
+   "level": 59,
+   "kind": "level",
+   "at": [
+    298.1,
+    1672.7
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    298.1,
+    828.7
+   ]
+  },
+  {
+   "level": 60,
+   "kind": "named",
+   "at": [
+    306.2,
+    1631.8
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    306.2,
+    787.8
+   ]
+  },
+  {
+   "level": 61,
+   "kind": "level",
+   "at": [
+    277.6,
+    1598.7
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    277.6,
+    754.7
+   ]
+  },
+  {
+   "level": 62,
+   "kind": "level",
+   "at": [
+    240.8,
+    1574.3
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    240.8,
+    730.3
+   ]
+  },
+  {
+   "level": 63,
+   "kind": "level",
+   "at": [
+    202.2,
+    1552.8
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    202.2,
+    708.8
+   ]
+  },
+  {
+   "level": 64,
+   "kind": "level",
+   "at": [
+    163.7,
+    1531.7
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    163.7,
+    687.7
+   ]
+  },
+  {
+   "level": 65,
+   "kind": "named",
+   "at": [
+    126.0,
+    1508.8
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    126.0,
+    664.8
+   ]
+  },
+  {
+   "level": 66,
+   "kind": "level",
+   "at": [
+    92.6,
+    1480.2
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    92.6,
+    636.2
+   ]
+  },
+  {
+   "level": 67,
+   "kind": "level",
+   "at": [
+    83.5,
+    1439.3
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    83.5,
+    595.3
+   ]
+  },
+  {
+   "level": 68,
+   "kind": "level",
+   "at": [
+    111.6,
+    1406.1
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    111.6,
+    562.1
+   ]
+  },
+  {
+   "level": 69,
+   "kind": "level",
+   "at": [
+    148.3,
+    1381.5
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    148.3,
+    537.5
+   ]
+  },
+  {
+   "level": 70,
+   "kind": "named",
+   "at": [
+    186.8,
+    1359.9
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    186.8,
+    515.9
+   ]
+  },
+  {
+   "level": 71,
+   "kind": "level",
+   "at": [
+    225.4,
+    1338.9
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    225.4,
+    494.9
+   ]
+  },
+  {
+   "level": 72,
+   "kind": "level",
+   "at": [
+    263.3,
+    1316.0
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    263.3,
+    472.0
+   ]
+  },
+  {
+   "level": 73,
+   "kind": "level",
+   "at": [
+    296.7,
+    1287.7
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    296.7,
+    443.7
+   ]
+  },
+  {
+   "level": 74,
+   "kind": "level",
+   "at": [
+    306.9,
+    1247.0
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    306.9,
+    403.0
+   ]
+  },
+  {
+   "level": 75,
+   "kind": "boss",
+   "at": [
+    279.1,
+    1213.2
+   ],
+   "chapter": "sunset",
+   "screen": 3,
+   "screen_at": [
+    279.1,
+    369.2
+   ]
+  },
+  {
+   "level": 76,
+   "kind": "level",
+   "at": [
+    242.5,
+    1188.6
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    242.5,
+    344.6
+   ]
+  },
+  {
+   "level": 77,
+   "kind": "level",
+   "at": [
+    204.1,
+    1167.1
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    204.1,
+    323.1
+   ]
+  },
+  {
+   "level": 78,
+   "kind": "level",
+   "at": [
+    165.5,
+    1146.0
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    165.5,
+    302.0
+   ]
+  },
+  {
+   "level": 79,
+   "kind": "level",
+   "at": [
+    127.7,
+    1123.3
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    127.7,
+    279.3
+   ]
+  },
+  {
+   "level": 80,
+   "kind": "named",
+   "at": [
+    93.9,
+    1095.0
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    93.9,
+    251.0
+   ]
+  },
+  {
+   "level": 81,
+   "kind": "level",
+   "at": [
+    82.8,
+    1054.6
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    82.8,
+    210.6
+   ]
+  },
+  {
+   "level": 82,
+   "kind": "level",
+   "at": [
+    110.1,
+    1020.5
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    110.1,
+    176.5
+   ]
+  },
+  {
+   "level": 83,
+   "kind": "level",
+   "at": [
+    146.6,
+    995.8
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    146.6,
+    151.8
+   ]
+  },
+  {
+   "level": 84,
+   "kind": "level",
+   "at": [
+    185.0,
+    974.2
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    185.0,
+    130.2
+   ]
+  },
+  {
+   "level": 85,
+   "kind": "named",
+   "at": [
+    223.6,
+    953.2
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    223.6,
+    109.2
+   ]
+  },
+  {
+   "level": 86,
+   "kind": "level",
+   "at": [
+    261.5,
+    930.5
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    261.5,
+    86.5
+   ]
+  },
+  {
+   "level": 87,
+   "kind": "level",
+   "at": [
+    295.4,
+    902.5
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    295.4,
+    58.5
+   ]
+  },
+  {
+   "level": 88,
+   "kind": "level",
+   "at": [
+    307.5,
+    862.3
+   ],
+   "chapter": "night",
+   "screen": 3,
+   "screen_at": [
+    307.5,
+    18.3
+   ]
+  },
+  {
+   "level": 89,
+   "kind": "level",
+   "at": [
+    280.8,
+    827.9
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    280.8,
+    827.9
+   ]
+  },
+  {
+   "level": 90,
+   "kind": "named",
+   "at": [
+    244.5,
+    803.1
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    244.5,
+    803.1
+   ]
+  },
+  {
+   "level": 91,
+   "kind": "level",
+   "at": [
+    206.0,
+    781.4
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    206.0,
+    781.4
+   ]
+  },
+  {
+   "level": 92,
+   "kind": "level",
+   "at": [
+    167.3,
+    760.4
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    167.3,
+    760.4
+   ]
+  },
+  {
+   "level": 93,
+   "kind": "level",
+   "at": [
+    129.3,
+    737.6
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    129.3,
+    737.6
+   ]
+  },
+  {
+   "level": 94,
+   "kind": "level",
+   "at": [
+    95.3,
+    710.0
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    95.3,
+    710.0
+   ]
+  },
+  {
+   "level": 95,
+   "kind": "named",
+   "at": [
+    82.2,
+    669.8
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    82.2,
+    669.8
+   ]
+  },
+  {
+   "level": 96,
+   "kind": "level",
+   "at": [
+    111.4,
+    638.6
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    111.4,
+    638.6
+   ]
+  },
+  {
+   "level": 97,
+   "kind": "level",
+   "at": [
+    148.4,
+    614.5
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    148.4,
+    614.5
+   ]
+  },
+  {
+   "level": 98,
+   "kind": "level",
+   "at": [
+    185.1,
+    589.7
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    185.1,
+    589.7
+   ]
+  },
+  {
+   "level": 99,
+   "kind": "level",
+   "at": [
+    217.5,
+    560.2
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    217.5,
+    560.2
+   ]
+  },
+  {
+   "level": 100,
+   "kind": "boss",
+   "at": [
+    232.2,
+    519.8
+   ],
+   "chapter": "night",
+   "screen": 4,
+   "screen_at": [
+    232.2,
+    519.8
+   ]
+  }
+ ],
+ "landmarks": {
+  "village": [
+   195.0,
+   3369.3
+  ],
+  "trollfort": [
+   230.1,
+   2648.1
+  ],
+  "mage-tower": [
+   305.9,
+   1917.4
+  ],
+  "arena": [
+   183.1,
+   1267.5
+  ],
+  "dark-tower": [
+   195.0,
+   394.9
+  ]
+ },
+ "chapters_from_y": {
+  "morning": 3369.3,
+  "golden": 2578.1,
+  "sunset": 1905.9,
+  "night": 1200.9
+ },
+ "haze": {
+  "morning": "#939188",
+  "golden": "#967e5c",
+  "sunset": "#84605c",
+  "night": "#28304e"
+ }
+}

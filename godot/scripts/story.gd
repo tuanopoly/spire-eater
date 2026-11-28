@@ -42,6 +42,9 @@ var closing := false
 var dark := false
 ## The page inside the margins, which panel frames and balloon places are measured in
 var area: Rect2
+## How much taller the page's panels are drawn than scenes.json gives them, so a page whose
+## last panel stops short reaches the bottom, see _fill_for
+var fill := 1.0
 var fonts := {}
 ## For placing balloons by hand: a grid over the page in its own units, and no balloons
 var grid := false
@@ -71,32 +74,22 @@ func _ready() -> void:
 	skip_button.text = "Skip"
 	skip_button.focus_mode = Control.FOCUS_NONE
 	skip_button.add_theme_font_override("font", font)
-	skip_button.add_theme_font_size_override("font_size", 20)
-	skip_button.add_theme_color_override("font_color", INK if dark else PAPER)
-	var plate := StyleBoxFlat.new()
-	plate.bg_color = Color(PAPER, 0.9) if dark else Color(INK, 0.85)
-	plate.set_corner_radius_all(12)
-	plate.content_margin_left = 18
-	plate.content_margin_right = 18
-	for look in ["normal", "hover", "pressed"]:
-		skip_button.add_theme_stylebox_override(look, plate)
+	UiKit.dark_button(skip_button)
 	skip_button.pressed.connect(skip)
 	paper.add_child(skip_button)
 	tap_hint = Label.new()
 	tap_hint.text = "Tap to go on"
 	tap_hint.add_theme_font_override("font", font)
-	tap_hint.add_theme_font_size_override("font_size", 18)
+	UiKit.words(tap_hint, UiKit.SMALL)
 	# On a small plate, since a panel that runs off the page may lie under it. The plate
 	# is nearly solid and the blink stops at 80%, so the words keep a contrast of at least
 	# 5 to 1 on the paper. It faded to 35% until 2026-10-05, pale grey on cream.
-	tap_hint.add_theme_color_override("font_color", PAPER)
-	var hint_plate := StyleBoxFlat.new()
-	hint_plate.bg_color = Color(INK, 0.92)
-	hint_plate.set_corner_radius_all(10)
+	var hint_plate := UiKit.nine("toggle-off", 4)
 	hint_plate.content_margin_left = 10
 	hint_plate.content_margin_right = 10
 	tap_hint.add_theme_stylebox_override("normal", hint_plate)
-	tap_hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	tap_hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	tap_hint.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	tap_hint.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	tap_hint.modulate.a = 0.0
 	paper.add_child(tap_hint)
@@ -139,14 +132,16 @@ func _lay_out() -> void:
 	# Skip at the page's top right, 52 tall so a finger finds it: it was 42, 2026-10-05
 	skip_button.position = page.position + Vector2(area.end.x - 88, top_room - 60)
 	skip_button.size = Vector2(88, 52)
-	tap_hint.position = page.position + Vector2(area.end.x - 148, screen.y - bottom_room + 6)
-	tap_hint.size = Vector2(148, 28)
+	tap_hint.position = page.position + Vector2(area.end.x - 112, screen.y - bottom_room + 6)
+	tap_hint.size = Vector2(112, 28)
 	var panels: Array = scene.panels
+	# The grid is in scenes.json's own units, for placing balloons
+	fill = 1.0 if grid else _fill_for(panels)
 	for i in panels.size():
 		var panel: Dictionary = panels[i]
 		var points := PackedVector2Array()
 		for p in panel.frame:
-			points.append(area.position + Vector2(p[0], p[1]) * area.size)
+			points.append(_on_page(p))
 		frames.append(_frame(panel, points, Rect2(Vector2.ZERO, page.size)))
 		for w in panel.words.size():
 			steps.append([i, w])
@@ -154,6 +149,26 @@ func _lay_out() -> void:
 		# itself, so it adds rhythm without adding a tap
 		if panel.words.is_empty():
 			steps.append([i, -1])
+
+
+## A page whose lowest panel ends above the page's foot left a strip of empty paper under it:
+## the 2.0 beats end at 0.92 and level 66's at 0.98 (producer, 2026-10-29). Every panel,
+## balloon and tail is drawn that much taller, so the last panel reaches the foot and each
+## picture shows a little less of its width. A page that already reaches it, or runs past
+## it, stays as it is, and no page stretches by more than a quarter.
+static func _fill_for(panels: Array) -> float:
+	var lowest := 0.0
+	for panel in panels:
+		for p in panel.frame:
+			lowest = maxf(lowest, float(p[1]))
+	if lowest >= 0.995 or lowest < 0.8:
+		return 1.0
+	return 1.0 / lowest
+
+
+## A point in page units, 0,0 at the page's top left and 1,1 at its bottom right, on the screen
+func _on_page(p: Array) -> Vector2:
+	return area.position + Vector2(float(p[0]), float(p[1]) * fill) * area.size
 
 
 ## Lays the page out for the screen's new size, with the panels and balloons shown so far
@@ -357,7 +372,7 @@ func _add_balloon(words: Dictionary, frame: Control, delay: float, at_once := fa
 	var home: Rect2 = frame.get_meta("home")
 	var center: Vector2
 	if words.has("pos"):
-		center = area.position + Vector2(words.pos[0], words.pos[1]) * area.size
+		center = _on_page(words.pos)
 	else:
 		var corner: String = words.get("at", "tl")
 		var half := balloon.reach + Vector2(10, 10)
@@ -368,7 +383,7 @@ func _add_balloon(words: Dictionary, frame: Control, delay: float, at_once := fa
 	center = center.clamp(balloon.reach + Vector2(4, 4), screen - balloon.reach - Vector2(4, 4))
 	balloon.position = center
 	if words.has("tail"):
-		balloon.tail = area.position + Vector2(words.tail[0], words.tail[1]) * area.size - center
+		balloon.tail = _on_page(words.tail) - center
 	balloon.queue_redraw()
 	if at_once:
 		return

@@ -201,6 +201,234 @@
         }
       ]
     },
+    "8": {
+      "panels": [
+        {
+          "id": "8-1",
+          "shot": "extreme wide: the place",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.38
+            ],
+            [
+              0,
+              0.42
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [
+            "slime"
+          ],
+          "picture": "Wide shot of a small village of red-roofed cottages at the foot of a round grey stone tower in soft morning light. Villagers step out of their doors, blinking. On the path, the last blue slime melts into a puddle. Flowers along a wooden fence. Calm sky in the top left for a caption. No hero.",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "The first village is free.",
+              "pos": [
+                0.27,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8-2",
+          "shot": "medium: the thanks",
+          "frame": [
+            [
+              -0.05,
+              0.45
+            ],
+            [
+              1.05,
+              0.41
+            ],
+            [
+              1.05,
+              0.9
+            ],
+            [
+              -0.05,
+              0.92
+            ]
+          ],
+          "ratio": "3:2",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Medium shot: a small village girl with two brown braids, a yellow dress and bare feet runs up and holds a yellow flower up to HERO, who kneels on one knee to take it, smiling, the sword resting on the ground. Villagers cheer and wave behind them. Soft morning light. Sky in the top right for a speech balloon.",
+          "style": "bleed",
+          "focus": [
+            0.44,
+            0.5
+          ],
+          "words": [
+            {
+              "kind": "say",
+              "at": "tr",
+              "text": "Thank you, knight!",
+              "pos": [
+                0.8,
+                0.465
+              ],
+              "tail": [
+                0.62,
+                0.62
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "16": {
+      "page": "dark",
+      "panels": [
+        {
+          "id": "16-1",
+          "shot": "insert: the mirror",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              0.7,
+              0
+            ],
+            [
+              0.66,
+              0.5
+            ],
+            [
+              0,
+              0.5
+            ]
+          ],
+          "ratio": "3:4",
+          "cast": [
+            "hero",
+            "darklord"
+          ],
+          "picture": "Insert shot in a dark stone room lit only by red light: a tall oval mirror of black glass in a black spiked frame. In the glass, small and far away, HERO climbs the stair of a round stone tower. A pale slender hand with dark red armoured cuffs rests on the frame at the edge of the picture. Only the hand shows. No face, no body. Dark space in the top left for a caption.",
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "Far away, someone is watching.",
+              "pos": [
+                0.84,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "16-2",
+          "shot": "wide from behind: the throne",
+          "frame": [
+            [
+              -0.05,
+              0.53
+            ],
+            [
+              1.05,
+              0.53
+            ],
+            [
+              1.05,
+              0.8
+            ],
+            [
+              -0.05,
+              0.82
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [
+            "darklord",
+            "trollchief"
+          ],
+          "picture": "Wide shot from behind and above, in deep shadow: a slim figure with long white hair and a black spiked crown sits on a black spiked throne, seen only from behind as a dark shape against the red glow of a black mirror. Her face is hidden. Below the throne kneels a huge hunched troll shape with a crown of bone spikes, its face in shadow, only its outline lit red. Dark space in the top left for a balloon.",
+          "style": "bleed",
+          "words": [
+            {
+              "kind": "say",
+              "at": "tl",
+              "text": "Who is this child?",
+              "pos": [
+                0.2,
+                0.585
+              ],
+              "tail": [
+                0.52,
+                0.64
+              ]
+            }
+          ]
+        },
+        {
+          "id": "16-3",
+          "shot": "close insert: the answer",
+          "frame": [
+            [
+              -0.05,
+              0.85
+            ],
+            [
+              1.05,
+              0.83
+            ],
+            [
+              1.05,
+              1.07
+            ],
+            [
+              -0.05,
+              1.07
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [
+            "trollchief"
+          ],
+          "picture": "Extreme close-up, a thin horizontal strip: a huge blue-grey hand with thick claws closes into a fist in red light, the knuckles cracking. Only the hand and wrist, with a bone bracelet. Dark space at the bottom right for a balloon.",
+          "style": "bleed",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "words": [
+            {
+              "kind": "say",
+              "at": "br",
+              "text": "Leave the little knight to me.",
+              "pos": [
+                0.8,
+                0.94
+              ],
+              "tail": [
+                0.55,
+                0.92
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "24": {
       "panels": [
         {
@@ -562,6 +790,190 @@
         }
       ]
     },
+    "32": {
+      "panels": [
+        {
+          "id": "32-1",
+          "shot": "extreme wide: the place",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.42
+            ],
+            [
+              0,
+              0.38
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [
+            "wolf",
+            "bandit",
+            "troll"
+          ],
+          "picture": "Wide shot of farmland in warm golden afternoon light: wheat fields trampled flat, a wooden farm with a broken fence, round grey stone towers on the hills. Grey wolves prowl through the wheat, and outlaws with red bandanas carry stolen sacks toward the towers. On the far tower tops stand huge blue-grey troll shapes. Dust hangs in the sunbeams. Sky in the top left for a caption. No hero.",
+          "focus": [
+            0.55,
+            0.5
+          ],
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "The trolls' land. Even the wolves serve them.",
+              "pos": [
+                0.3,
+                0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "32-2",
+          "shot": "medium: the stand",
+          "frame": [
+            [
+              -0.05,
+              0.41
+            ],
+            [
+              1.05,
+              0.45
+            ],
+            [
+              1.05,
+              0.92
+            ],
+            [
+              -0.05,
+              0.9
+            ]
+          ],
+          "ratio": "3:2",
+          "cast": [
+            "hero",
+            "wolf",
+            "bandit"
+          ],
+          "picture": "Medium shot in a trampled wheat field: HERO stands with the sword drawn, facing a grey wolf that bares its teeth. A wiry outlaw with a red bandana peeks out from behind a hay bale, a curved knife in hand. Warm golden light, dust in the air. Sky in the top right for a speech balloon.",
+          "style": "bleed",
+          "words": [
+            {
+              "kind": "shout",
+              "at": "tr",
+              "text": "Leave these farms alone!",
+              "pos": [
+                0.72,
+                0.5
+              ],
+              "tail": [
+                0.42,
+                0.58
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "41": {
+      "panels": [
+        {
+          "id": "41-1",
+          "shot": "medium: the rescue",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.42
+            ],
+            [
+              0,
+              0.45
+            ]
+          ],
+          "ratio": "4:3",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Medium shot inside a troll camp of sharpened wooden stakes: HERO breaks the lock of a wooden cage with the pommel of the sword. Inside, an old farmer with a grey beard, a straw hat, a patched blue shirt and brown trousers looks out, surprised and hopeful. Warm late afternoon light. Space in the top left for a balloon.",
+          "words": [
+            {
+              "kind": "say",
+              "at": "tl",
+              "text": "You came all this way for us?",
+              "pos": [
+                0.21,
+                0.06
+              ],
+              "tail": [
+                0.92,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "41-2",
+          "shot": "over the shoulder: where they go",
+          "frame": [
+            [
+              -0.05,
+              0.48
+            ],
+            [
+              1.05,
+              0.45
+            ],
+            [
+              1.05,
+              0.9
+            ],
+            [
+              -0.05,
+              0.92
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [],
+          "picture": "Over-the-shoulder shot from behind the old farmer, his straw hat and shoulder large in the near right. His arm points far away to a round stone tower on the horizon wrapped in glowing purple fog, with purple runes around its windows, under a dusk sky. Sky in the top left for a balloon.",
+          "style": "bleed",
+          "focus": [
+            0.58,
+            0.5
+          ],
+          "words": [
+            {
+              "kind": "say",
+              "at": "tl",
+              "text": "They take everyone to the wizard's tower.",
+              "pos": [
+                0.27,
+                0.53
+              ],
+              "tail": [
+                0.62,
+                0.62
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "49": {
       "panels": [
         {
@@ -905,6 +1317,201 @@
         }
       ]
     },
+    "57": {
+      "panels": [
+        {
+          "id": "57-1",
+          "shot": "extreme wide: the place",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.38
+            ],
+            [
+              0,
+              0.42
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [
+            "imp",
+            "spellbook"
+          ],
+          "picture": "Wide shot at sunset of a quiet land under a spell: teal runes float in every cottage window, open spellbooks with teeth drift between the round stone towers like birds, and small red-orange imps with bat wings dance on the rooftops. Orange and pink sunset sky. No people. Sky in the top left for a caption.",
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "The Archmage is beaten. His spells are not.",
+              "pos": [
+                0.3,
+                0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "57-2",
+          "shot": "medium: the joke",
+          "frame": [
+            [
+              -0.05,
+              0.45
+            ],
+            [
+              1.05,
+              0.41
+            ],
+            [
+              1.05,
+              0.9
+            ],
+            [
+              -0.05,
+              0.92
+            ]
+          ],
+          "ratio": "3:2",
+          "cast": [
+            "hero",
+            "spellbook"
+          ],
+          "picture": "Medium shot on a cobbled street at sunset: HERO walks forward with the sword ready, eyes rolled sideways, while behind the hero's head an open brown spellbook with a row of teeth and one yellow eye floats close, about to bite. Comic and a little tense. Sunset light. Space in the top left for a balloon.",
+          "style": "bleed",
+          "words": [
+            {
+              "kind": "say",
+              "at": "tl",
+              "text": "I can hear you, book.",
+              "pos": [
+                0.22,
+                0.52
+              ],
+              "tail": [
+                0.4,
+                0.62
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "66": {
+      "page": "dark",
+      "panels": [
+        {
+          "id": "66-1",
+          "shot": "insert: the cracked mirror",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              0.7,
+              0
+            ],
+            [
+              0.66,
+              0.52
+            ],
+            [
+              0,
+              0.52
+            ]
+          ],
+          "ratio": "3:4",
+          "cast": [
+            "hero",
+            "darklord"
+          ],
+          "picture": "Insert shot in a dark stone room lit by red light: the tall oval black mirror in its spiked frame, now with a long crack across the glass. In the glass, small and far away, HERO stands on top of a round stone tower at sunset. A pale slender hand with dark red armoured cuffs grips the frame hard. Only the hand shows. Dark space in the top left for a balloon.",
+          "words": [
+            {
+              "kind": "say",
+              "at": "tl",
+              "text": "Enough.",
+              "pos": [
+                0.86,
+                0.13
+              ],
+              "tail": [
+                0.62,
+                0.3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "66-2",
+          "shot": "low angle: the order",
+          "frame": [
+            [
+              -0.05,
+              0.55
+            ],
+            [
+              1.05,
+              0.55
+            ],
+            [
+              1.05,
+              0.95
+            ],
+            [
+              -0.05,
+              0.98
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [
+            "champion"
+          ],
+          "picture": "Low-angle shot in red shadow: a tall warrior in a bronze crested helmet kneels on one knee before the foot of a black spiked throne, a huge double-bladed axe resting beside him. His face is hidden in the helmet's shadow. Only the throne's foot shows, no one on it. Red light from behind. Dark space in the top left and bottom right for two balloons.",
+          "style": "bleed",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "words": [
+            {
+              "kind": "say",
+              "at": "tl",
+              "text": "Champion. End this climb.",
+              "pos": [
+                0.2,
+                0.61
+              ],
+              "tail": [
+                0.1,
+                0.5
+              ]
+            },
+            {
+              "kind": "say",
+              "at": "br",
+              "text": "As you command.",
+              "pos": [
+                0.8,
+                0.9
+              ],
+              "tail": [
+                0.45,
+                0.72
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "74": {
       "panels": [
         {
@@ -1191,6 +1798,188 @@
               "pos": [
                 0.869,
                 0.812
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "82": {
+      "panels": [
+        {
+          "id": "82-1",
+          "shot": "extreme wide: the place",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.42
+            ],
+            [
+              0,
+              0.38
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [
+            "bat",
+            "gargoyle",
+            "shadowknight"
+          ],
+          "picture": "Extreme wide shot at night under a red storm sky: a road of black stone climbs a cliff to the Dark Lord's castle, black spires and red windows. Black bats swarm in the sky, charcoal stone gargoyles crouch on the walls, and knights in black armour wrapped in blue-black smoke guard the gate. No hero. Sky in the top left for a caption.",
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "The Dark Lord's castle. The last climb.",
+              "pos": [
+                0.3,
+                0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "82-2",
+          "shot": "wide from behind: not alone",
+          "frame": [
+            [
+              -0.05,
+              0.41
+            ],
+            [
+              1.05,
+              0.45
+            ],
+            [
+              1.05,
+              0.92
+            ],
+            [
+              -0.05,
+              0.9
+            ]
+          ],
+          "ratio": "3:2",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Wide shot from behind HERO at the start of the black stone road, looking up at the castle under the red sky. Far behind the hero, down the hill, a long line of villagers raises torches. At the front of them stand a small village girl with two brown braids and a yellow dress, and an old farmer with a grey beard and a straw hat. Warm torchlight against the red night. Sky in the top right for a balloon.",
+          "style": "bleed",
+          "focus": [
+            0.55,
+            0.5
+          ],
+          "words": [
+            {
+              "kind": "shout",
+              "at": "tr",
+              "text": "We're with you!",
+              "pos": [
+                0.74,
+                0.52
+              ],
+              "tail": [
+                0.7,
+                0.72
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "91": {
+      "panels": [
+        {
+          "id": "91-1",
+          "shot": "extreme wide: what the climb did",
+          "frame": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.38
+            ],
+            [
+              0,
+              0.42
+            ]
+          ],
+          "ratio": "16:9",
+          "cast": [],
+          "picture": "Extreme wide shot looking back from a high black tower toward the far horizon: the red storm still hangs overhead, but far away, where the climb began, the first golden light of dawn falls on green fields, a winding river and red-roofed villages that have come back to life. The dark near land and the green far land are the point. No characters. Sky in the top left for a caption.",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "words": [
+            {
+              "kind": "box",
+              "at": "tl",
+              "text": "Behind you, the land is green again.",
+              "pos": [
+                0.28,
+                0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "91-2",
+          "shot": "close-up: almost there",
+          "frame": [
+            [
+              -0.05,
+              0.45
+            ],
+            [
+              1.05,
+              0.41
+            ],
+            [
+              1.05,
+              0.9
+            ],
+            [
+              -0.05,
+              0.92
+            ]
+          ],
+          "ratio": "3:2",
+          "cast": [
+            "hero"
+          ],
+          "picture": "Close-up of HERO's face at night: red storm light on one side of the face and soft golden dawn light on the other, a small tired smile, eyes fixed ahead on a black tower. Dark sky in the top left for a balloon.",
+          "style": "bleed",
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "words": [
+            {
+              "kind": "say",
+              "at": "tl",
+              "text": "Nine more towers.",
+              "pos": [
+                0.2,
+                0.52
+              ],
+              "tail": [
+                0.35,
+                0.62
               ]
             }
           ]

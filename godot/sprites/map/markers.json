@@ -1,0 +1,215 @@
+{
+ "about": "Each marker's size and anchor in its own pixels. Put the anchor on the stone's \"at\" in map.json. A crown's anchor is its bottom middle: put it at the stone's \"at\" y minus 10, or minus 11 on a boss stone. stone-boss-won-<boss> replaces stone-boss once that boss is beaten: trollchief 25, archmage 50, champion 75, darklord 100.",
+ "markers": {
+  "stone": {
+   "size": [
+    30,
+    19
+   ],
+   "anchor": [
+    14.5,
+    8
+   ]
+  },
+  "stone-next": {
+   "size": [
+    32,
+    21
+   ],
+   "anchor": [
+    15.5,
+    9
+   ]
+  },
+  "stone-locked": {
+   "size": [
+    30,
+    19
+   ],
+   "anchor": [
+    14.5,
+    8
+   ]
+  },
+  "stone-boss": {
+   "size": [
+    34,
+    36
+   ],
+   "anchor": [
+    16.5,
+    23
+   ]
+  },
+  "stone-boss-won-trollchief": {
+   "size": [
+    34,
+    43
+   ],
+   "anchor": [
+    16.5,
+    30
+   ]
+  },
+  "stone-boss-won-archmage": {
+   "size": [
+    34,
+    43
+   ],
+   "anchor": [
+    16.5,
+    30
+   ]
+  },
+  "stone-boss-won-champion": {
+   "size": [
+    34,
+    43
+   ],
+   "anchor": [
+    16.5,
+    30
+   ]
+  },
+  "stone-boss-won-darklord": {
+   "size": [
+    34,
+    43
+   ],
+   "anchor": [
+    16.5,
+    30
+   ]
+  },
+  "stone-boss-locked": {
+   "size": [
+    34,
+    36
+   ],
+   "anchor": [
+    16.5,
+    23
+   ]
+  },
+  "badge-trollchief": {
+   "size": [
+    11,
+    11
+   ],
+   "anchor": [
+    5.0,
+    5.0
+   ]
+  },
+  "badge-archmage": {
+   "size": [
+    11,
+    12
+   ],
+   "anchor": [
+    5.0,
+    5.5
+   ]
+  },
+  "badge-champion": {
+   "size": [
+    11,
+    11
+   ],
+   "anchor": [
+    5.0,
+    5.0
+   ]
+  },
+  "badge-darklord": {
+   "size": [
+    11,
+    12
+   ],
+   "anchor": [
+    5.0,
+    5.5
+   ]
+  },
+  "stone-named": {
+   "size": [
+    30,
+    29
+   ],
+   "anchor": [
+    14.5,
+    18
+   ]
+  },
+  "stone-named-locked": {
+   "size": [
+    30,
+    29
+   ],
+   "anchor": [
+    14.5,
+    18
+   ]
+  },
+  "crown": {
+   "size": [
+    11,
+    7
+   ],
+   "anchor": [
+    5.0,
+    6
+   ]
+  },
+  "crown-empty": {
+   "size": [
+    11,
+    7
+   ],
+   "anchor": [
+    5.0,
+    6
+   ]
+  },
+  "badge-25": {
+   "size": [
+    11,
+    11
+   ],
+   "anchor": [
+    5.0,
+    5.0
+   ]
+  },
+  "badge-50": {
+   "size": [
+    11,
+    12
+   ],
+   "anchor": [
+    5.0,
+    5.5
+   ]
+  },
+  "badge-75": {
+   "size": [
+    11,
+    11
+   ],
+   "anchor": [
+    5.0,
+    5.0
+   ]
+  },
+  "badge-100": {
+   "size": [
+    11,
+    12
+   ],
+   "anchor": [
+    5.0,
+    5.5
+   ]
+  }
+ }
+}
